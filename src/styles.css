@@ -55,7 +55,7 @@ a:hover { color: var(--primary-dark); }
   text-decoration: none; display: flex; align-items: center; gap: 0.5rem;
 }
 .navbar-brand:hover { color: var(--primary); }
-.navbar-brand svg { width: 28px; height: 28px; }
+.navbar-brand img { width: 28px; height: 28px; }
 .nav-links { display: flex; gap: 2rem; list-style: none; }
 .nav-links a {
   color: var(--text-muted-light); font-size: 0.9rem; font-weight: 500;
