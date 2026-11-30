@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for Automated Climate Action Maker (ACAM) - 100% On-Device, Zero-Telemetry Browser Extension" />
+  <title>Privacy Policy | Automated Climate Action Maker (ACAM)</title>
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --card-bg: #ffffff;
+      --text: #111827;
+      --text-muted: #4b5563;
+      --primary: #059669;
+      --primary-light: #ecfdf5;
+      --border: #e5e7eb;
+      --code-bg: #f3f4f6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card-bg: #1e293b;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --primary: #10b981;
+        --primary-light: #064e3b;
+        --border: #334155;
+        --code-bg: #0f172a;
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.3rem;
+      color: var(--text);
+    }
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+    p {
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+    ul, ol {
+      margin-left: 1.5rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-muted);
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 2rem 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--primary);
+    }
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 1.5rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+    th {
+      background: var(--code-bg);
+      font-weight: 700;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-badge">🛡️ Official Policy</div>
+    <h1>Privacy Policy for Automated Climate Action Maker (ACAM)</h1>
+<p><em>Last updated: November 2026</em></p>
+<p>ACAM is a local-first Chrome extension. Your browsing data stays in your browser, and we don't run servers to collect it. This policy explains exactly what ACAM does and doesn't do with your information.</p>
+<hr />
+<h2>1. Your Data Stays on Your Device</h2>
+<p>ACAM never sends your browsing history, visited URLs, interest profiles, location estimates, or any personal identifiers to any server. Period.</p>
+<ul>
+<li><strong>No servers:</strong> We don't operate telemetry servers, analytics collectors, or cloud databases.</li>
+<li><strong>No tracking libraries:</strong> No Google Analytics, no Mixpanel, no Sentry, no third-party scripts of any kind.</li>
+<li><strong>Sandboxed execution:</strong> The extension's Content Security Policy locks script execution to <code>'self'</code>. No third-party code runs inside ACAM.</li>
+</ul>
+<hr />
+<h2>2. What ACAM Does on Your Device</h2>
+<p>Everything below happens locally in your browser. None of it is sent anywhere.</p>
+<h3>A. Browsing Profile</h3>
+<ul>
+<li><strong>What it reads:</strong> When you trigger a scan or have auto-scan on, ACAM reads your local Chrome history.</li>
+<li><strong>Interests:</strong> It classifies your browsing into broad categories (food, travel, fitness, etc.) and figures out what motivates you (cost savings, health, community) to pick relevant nudges.</li>
+<li><strong>What it stores:</strong> Only aggregated scores and category tallies go into <code>chrome.storage.local</code>. Full URLs are processed in memory and thrown away.</li>
+</ul>
+<h3>B. Location Estimate</h3>
+<ul>
+<li>ACAM guesses your approximate city from your browsing patterns (local news sites, city-specific domains) to show nearby climate events. This guess stays on your device.</li>
+</ul>
+<h3>C. Impact Metrics &amp; Preferences</h3>
+<ul>
+<li>Your point tallies (CO₂ avoided, civic actions), nudge frequency settings, and preferences are stored locally in <code>chrome.storage.local</code>.</li>
+</ul>
+<hr />
+<h2>3. Chrome Permissions</h2>
+<p>ACAM only requests permissions it actually needs:</p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Permission</th><th>Justification</th></tr></thead>
+<tbody>
+<tr><td><code>history</code></td><td>Needed to read your browsing history locally for profile building and recommendations.</td></tr>
+<tr><td><code>storage</code></td><td>Needed to save your profile scores, impact metrics, and settings in local browser storage.</td></tr>
+<tr><td><code>alarms</code></td><td>Needed to schedule periodic profile refreshes without running a constant background timer.</td></tr>
+<tr><td><code>host_permissions</code> (10 partner sites)</td><td>Needed to link you to refurbished and secondhand alternatives on these sites: Back Market, eBay, Swappa, ThredUp, Poshmark, Depop, ThriftBooks, Better World Books, Chairish, and AptDeco. Also used to check whether listings exist before showing a link.</td></tr>
+</tbody></table></div>
+<hr />
+<h2>4. Your Controls</h2>
+<ul>
+<li><strong>Purge Local Cache:</strong> Hit "Purge Local Cache" in the popup to wipe all stored data instantly.</li>
+<li><strong>Nudge Frequency:</strong> Control how often ACAM shows recommendations with the frequency dial.</li>
+<li><strong>Uninstall:</strong> Removing the extension deletes everything it stored.</li>
+</ul>
+<hr />
+<h2>5. Chrome Web Store Limited Use Disclosure</h2>
+<p>ACAM complies with the Chrome Web Store <strong>User Data Policy</strong> and <strong>Limited Use</strong> requirements:</p>
+<ol>
+<li>Your data is only used to show you climate nudges and recommendations on your own screen.</li>
+<li>Your data is never sold, shared with third parties, or used for advertising.</li>
+<li>No human ever sees your browsing data.</li>
+</ol>
+<hr />
+<h2>6. Open Source</h2>
+<p>ACAM is open source. You can verify everything in this policy by reading the <a href="https://github.com/krzheng3150/automated-climate-action-maker" target="_blank" rel="noopener noreferrer">source code</a>. Questions or concerns? <a href="https://github.com/krzheng3150/automated-climate-action-maker/issues" target="_blank" rel="noopener noreferrer">Open an issue</a>.</p>
+<hr />
+<h2>7. Frequently Asked Questions</h2>
+<h3>Does ACAM connect to the internet?</h3>
+<p>Only to check whether refurbished or secondhand products are available before showing you a link. These requests contain a product search term — never your browsing history, identity, or profile. Responses are cached in temporary session storage (5-minute TTL) and are never written to disk.</p>
+<h3>Does ACAM know my location?</h3>
+<p>ACAM estimates your approximate city from your browsing patterns (e.g., visiting local news or city-specific sites) so it can rank nearby climate events higher. This estimate is computed entirely on your device and is never sent anywhere.</p>
+<h3>What does ACAM learn about my interests?</h3>
+<p>ACAM classifies your browsing into broad categories like food, travel, fitness, and community to personalize which nudges it shows you. This profile is built and stored entirely in your browser. No one else — including us — ever sees it.</p>
+<h3>Will ACAM ever use affiliate links?</h3>
+<p>The infrastructure to support affiliate tagging exists in the codebase but is currently disabled for all partners. If enabled in the future, tags would be static and public — never personalized per user or per install. This policy will be updated to reflect any change.</p>
+
+    <div class="footer">
+      Automated Climate Action Maker (ACAM) • Verified 100% On-Device & Zero Telemetry
+    </div>
+  </div>
+</body>
+</html>
